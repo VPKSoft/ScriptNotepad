@@ -1,6 +1,8 @@
 # ScriptNotepad
 A tabbed notepad/text/code software with scripting support (C#) to manipulate a file's contents. The software is based on the [Scintilla.NET](https://github.com/VPKSoft/ScintillaNET) control.
 
+⚠️ **12/16/26**: This repository has been archived in favor of new version written in Rust, Typescript and React: [ScriptNotepadNext](https://github.com/VPKSoft/ScriptNotepadNext) ⚠️
+
 ## Features
 * Support for multiple programming languages for code folding and highlighing.
 * Support for spell checking via Hunspell dictionaries.
